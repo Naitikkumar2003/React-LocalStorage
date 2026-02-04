@@ -1,16 +1,17 @@
-import React, { useState, useEffect, use } from "react";
+// ...existing code...
+import React, { useState, useEffect } from "react";
 import viteLogo from '/vite.svg'
 import './App.css'
-import { useLocalStorage  } from "./hooks/useLocalStorage";
-
+import { useLocalStorage } from "./hooks/useLocalStorage";
+import timer from './Timer';
+import {Arrayorders} from './ArrayOrders'
 
 function App() {
-  const {getval} = useLocalStorage("name","harsh")
-
   return (
-   
-  <div>Hello world</div>
-  )
-};
+    <Arrayorders />
 
-export default App
+    
+  );
+}
+
+export default App;
